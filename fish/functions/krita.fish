@@ -1,0 +1,3 @@
+function krita --wraps='QT_XCB_GL_INTEGRATION=none QT_SCALE_FACTOR=0.85 QT_AUTO_SCREEN_SCALE_FACTOR=0 QT_QPA_PLATFORM=xcb ~/Downloads/krita-5.3.2.1-x86_64.AppImage' --description 'alias krita=QT_XCB_GL_INTEGRATION=none QT_SCALE_FACTOR=0.85 QT_AUTO_SCREEN_SCALE_FACTOR=0 QT_QPA_PLATFORM=xcb ~/Downloads/krita-5.3.2.1-x86_64.AppImage'
+    QT_XCB_GL_INTEGRATION=none QT_SCALE_FACTOR=0.85 QT_AUTO_SCREEN_SCALE_FACTOR=0 QT_QPA_PLATFORM=xcb ~/Downloads/krita-5.3.2.1-x86_64.AppImage $argv
+end

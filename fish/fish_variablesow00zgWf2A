@@ -1,0 +1,4 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR __fish_initialized:4300
+SETUVAR fish_user_paths:/home/modit/\x2elocal/share/pnpm\x1e/home/modit/\x2envm/versions/node/v24\x2e8\x2e0/bin\x1e/home/modit/\x2elocal/share/pnpm
